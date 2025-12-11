@@ -1,5 +1,5 @@
 YouTube Video Manager
-This is a simple command-line interface (CLI) application written in Python to manage a list of favorite YouTube videos. It allows users to view, add, update, and delete video entries, storing the data in a local JSON file (youtube.txt).
+This is a simple command-line interface (CLI) application written in Python to manage a list of your videos. It allows users to view, add, update, and delete video entries, storing the data in a local JSON file (youtube.txt).
 
 Features:
 1) View All Videos: Display a numbered list of all saved videos, including their names and durations.
