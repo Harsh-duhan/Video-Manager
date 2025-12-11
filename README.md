@@ -13,17 +13,11 @@ Features:
 5) Persistent Storage: Data is saved to and loaded from a local file (youtube.txt) using JSON serialization.
 
 :- Getting Started
-Prerequisites
+  Prerequisites
 You need Python 3.x installed on your system to run this application.
 
 Installation
 Clone the repository (or download the Video_Manager.py file):
-
-Bash
-
-git clone <your-repository-url>
-cd youtube-video-manager-project
-No extra dependencies are required. The script uses Python's built-in json module.
 
 How to Run
 Open your terminal or command prompt.
@@ -31,8 +25,6 @@ Open your terminal or command prompt.
 Navigate to the directory where you saved Video_Manager.py.
 
 Execute the script using the Python interpreter:
-
-Bash
 
 python Video_Manager.py
 := Usage
@@ -60,9 +52,9 @@ enter video time: 25:00
 3. Update Video
 Enter 3, and the app will first show the current list. Enter the number corresponding to the video you want to change:
 
-enter the video number to update: 2
-enter the new video name: Django Advanced Features
-enter the new video time: 50:00
+Enter the video number to update: 2
+Enter the new video name: Django Advanced Features
+Enter the new video time: 50:00
 4. Delete Video
 Enter 4, view the list, and then enter the number of the video to delete:
 
